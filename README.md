@@ -10,21 +10,15 @@ SDK for options trading on Arbitrum via Yield Alcor Finance.
 - Dutch auction pricing mechanism
 - Leverage support (up to 5x for CALLs, 6x for STRADDLEs)
 
-## Installation
-
-```bash
-npm install @alcor/yield-sdk ethers
-```
-
 ## Quick Start
 
 ```typescript
 import { ethers } from 'ethers';
-import { YieldSDK } from '@alcor/yield-sdk';
+import { AlcorSDK } from 'alcor-sdk';
 
 const provider = new ethers.providers.JsonRpcProvider('https://arb1.arbitrum.io/rpc');
 const wallet = new ethers.Wallet('YOUR_PRIVATE_KEY', provider);
-const sdk = new YieldSDK(provider, wallet);
+const sdk = new AlcorSDK(provider, wallet);
 ```
 
 ## Usage

@@ -1,5 +1,5 @@
 {
-  "name": "@alcor/yield-sdk",
+  "name": "alcor-sdk",
   "version": "1.0.0",
   "description": "Minimal SDK for Yield Alcor Finance options trading",
   "main": "dist/index.js",
@@ -15,7 +15,6 @@
     "example": "ts-node examples/example.ts",
     "dev": "ts-node src/index.ts",
     "test": "jest",
-    "test:integration": "jest integration.test.ts",
     "test:sell": "jest sell-call.test.ts",
     "test:buy": "jest buy-call.test.ts",
     "test:straddle": "jest straddle.test.ts",

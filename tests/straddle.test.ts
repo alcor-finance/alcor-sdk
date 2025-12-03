@@ -1,5 +1,5 @@
 import { ethers, BigNumber } from 'ethers';
-import { YieldSDK } from '../src';
+import { AlcorSDK } from '../src';
 import {
   ANVIL_RPC,
   TAKER_PRIVATE_KEY,
@@ -14,8 +14,8 @@ describe('STRADDLE Options Integration Tests', () => {
   let provider: ethers.providers.JsonRpcProvider;
   let takerWallet: ethers.Wallet;
   let marketMakerWallet: ethers.Wallet;
-  let takerSDK: YieldSDK;
-  let marketMakerSDK: YieldSDK;
+  let takerSDK: AlcorSDK;
+  let marketMakerSDK: AlcorSDK;
   let sellOrderId: BigNumber;
   let optionId: BigNumber;
 
@@ -52,8 +52,8 @@ describe('STRADDLE Options Integration Tests', () => {
     expect(mmUsdc.gt(0)).toBeTruthy();
 
     // Initialize SDKs
-    takerSDK = new YieldSDK(provider, takerWallet);
-    marketMakerSDK = new YieldSDK(provider, marketMakerWallet);
+    takerSDK = new AlcorSDK(provider, takerWallet);
+    marketMakerSDK = new AlcorSDK(provider, marketMakerWallet);
 
     console.log('✅ Setup complete!\n');
   });

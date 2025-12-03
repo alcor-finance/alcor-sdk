@@ -1,5 +1,5 @@
 // Main SDK export
-export { YieldSDK } from './client';
+export { AlcorSDK } from './client';
 
 // Type exports
 export {

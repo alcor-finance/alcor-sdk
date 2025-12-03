@@ -13,7 +13,7 @@ import {
   SettleResult
 } from './types';
 
-export class YieldSDK {
+export class AlcorSDK {
   private provider: providers.Provider;
   private signer?: Signer;
 
