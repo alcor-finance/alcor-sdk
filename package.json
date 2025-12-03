@@ -1,0 +1,51 @@
+{
+  "name": "@alcor/yield-sdk",
+  "version": "1.0.0",
+  "description": "Minimal SDK for Yield Alcor Finance options trading",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "example": "ts-node examples/example.ts",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "test:integration": "jest integration.test.ts",
+    "test:sell": "jest sell-call.test.ts",
+    "test:buy": "jest buy-call.test.ts",
+    "test:straddle": "jest straddle.test.ts",
+    "test:all": "jest --testMatch='**/*.test.ts'"
+  },
+  "keywords": [
+    "yield",
+    "alcor",
+    "options",
+    "defi",
+    "arbitrum",
+    "ethereum",
+    "web3",
+    "blockchain"
+  ],
+  "author": "Alcor Finance",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "ethers": "^5.7.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.0.0",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
